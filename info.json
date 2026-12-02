@@ -1,0 +1,25 @@
+{
+    "prefix": "healthicons",
+    "name": "Health Icons",
+    "total": 2126,
+    "version": "3.1.0",
+    "author": {
+        "name": "Resolve to Save Lives",
+        "url": "https://github.com/resolvetosavelives/healthicons"
+    },
+    "license": {
+        "title": "MIT",
+        "spdx": "MIT",
+        "url": "https://github.com/resolvetosavelives/healthicons/blob/main/LICENSE"
+    },
+    "samples": [
+        "cold-chain",
+        "emergency-post"
+    ],
+    "height": 24,
+    "category": "High Detail",
+    "tags": [
+        "Precise Shapes"
+    ],
+    "palette": false
+}
